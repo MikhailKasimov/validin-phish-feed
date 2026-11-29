@@ -107255,3 +107255,8 @@ recovery-ldphone.live
 root.130-12-182-58.cprapid.com
 ww-lciuodcom.shop
 wwlciodcom.shop
+
+# Reference: https://github.com/MikhailKasimov/validin-phish-feed/pull/19
+# Reference: https://x.com/PaganiGouda/status/2122732701568630991
+
+fcsskoolapps.co.in 
