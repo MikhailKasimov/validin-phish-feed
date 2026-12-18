@@ -11480,3 +11480,7 @@ zzzzubkova.ru
 # Reference: https://www.virustotal.com/gui/domain/bigbullmarketing.com/relations
 
 bigbullmarketing.com
+
+# Reference: https://www.silentpush.com/blog/pointe-fisher/
+
+balletschool.cfd
