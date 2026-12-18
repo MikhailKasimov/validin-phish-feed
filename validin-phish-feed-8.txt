@@ -11704,3 +11704,10 @@ woordkla.shop
 wtvoicecs.casa
 wtvoices.casa
 wtvoices.lol
+
+# Reference: https://x.com/volrant136/status/2133790239240212522
+
+login.pral-com-pk-483.workers.dev
+exchange-pral-pk.b-cdn.net
+mail-fbr-gov-pk.surge.sh
+pral-com-pk-483.workers.dev
